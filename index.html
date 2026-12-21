@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metasebiya Dagnew | Web Developer Portfolio</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#090d19;color:#e9edff;font:16px/1.6 system-ui,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button,a{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #79ddff;outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding:0 28px}header{position:sticky;top:0;z-index:3;background:#090d19ed;border-bottom:1px solid #242c42;backdrop-filter:blur(16px)}nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:800;letter-spacing:-1px;font-size:23px}.brand b{color:#78dcff}.links{display:flex;gap:24px;color:#b5bfd9;font-size:14px}.links a:hover{color:white}.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 25%,#252052 0,transparent 43%),radial-gradient(ellipse at 15% 10%,#10263c 0,transparent 40%)}.hero-grid{min-height:520px;display:grid;grid-template-columns:1.35fr .8fr;align-items:center;gap:38px;padding-top:48px;padding-bottom:52px}.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#84ddff}.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid #34536a;border-radius:99px;padding:6px 13px;color:#a8e6ff;font-size:12px;background:#142339}.dot{width:8px;height:8px;border-radius:50%;background:#72e8b0;box-shadow:0 0 12px #72e8b0}h1{font-size:clamp(42px,6vw,76px);line-height:1.04;letter-spacing:-.065em;margin:20px 0 14px}h1 span,.gradient{background:linear-gradient(110deg,#7de2ff,#ab91ff);background-clip:text;color:transparent}.lead{font-size:clamp(19px,2.5vw,26px);font-weight:600;color:#c3cbea;margin:0 0 12px}.muted{color:#a5b0cb}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;border:1px solid #39445e;border-radius:10px;padding:11px 19px;background:#171e31;color:#edf1ff;font-weight:650;font-size:14px}.primary{background:linear-gradient(110deg,#80dfff,#ac9cff);border:0;color:#11162c}.portrait{position:relative;aspect-ratio:1;max-width:330px;width:100%;margin:auto;border:1px solid #695fb0;border-radius:34px;display:grid;place-items:center;background:linear-gradient(145deg,#1c2945,#211b43);box-shadow:0 0 65px #7960ef25;overflow:hidden}.portrait:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#a3bfff15 1px,transparent 1px),linear-gradient(90deg,#a3bfff15 1px,transparent 1px);background-size:25px 25px;mask-image:linear-gradient(black,transparent)}.monogram{font-size:clamp(65px,10vw,130px);font-weight:800;letter-spacing:-.1em;line-height:1;filter:drop-shadow(0 0 18px #8e8aff55)}.portrait small{position:absolute;bottom:19px;color:#b7b2e9;letter-spacing:2px;font-size:10px;text-transform:uppercase}section{padding:55px 0;scroll-margin-top:75px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:23px}h2{font-size:clamp(27px,4vw,42px);letter-spacing:-.045em;line-height:1.15;margin:5px 0}h3{line-height:1.3;margin:0 0 8px}p{margin:0 0 12px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{border:1px solid #29334b;background:linear-gradient(145deg,#141b2d,#101625);border-radius:17px;overflow:hidden}.art{height:125px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(125deg,#182f4a,#24204c)}.art:before{content:'';position:absolute;inset:0;background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0c 1px,transparent 1px);background-size:20px 20px}.art svg{width:138px;height:88px;position:relative;filter:drop-shadow(0 0 10px #75bfff55)}.card-body{padding:20px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.tag{font-size:11px;color:#b9d5ff;background:#1b2942;border:1px solid #30405b;border-radius:20px;padding:3px 9px}.split{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}.box{padding:23px}.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}.skills .tag{font-size:14px;padding:6px 13px}.alt{background:#0c1221;border-block:1px solid #20283a}footer{border-top:1px solid #252e42;padding:24px 0;color:#a5b0cb;font-size:13px}.note{font-size:13px;color:#9aa8c4}dialog{background:#111a2d;color:#e9edff;border:1px solid #40506e;border-radius:20px;width:min(560px,92vw);padding:25px;max-height:85vh;overflow:auto}dialog::backdrop{background:#030611bd;backdrop-filter:blur(5px)}.dialog-head{display:flex;justify-content:space-between;align-items:start;gap:12px}.demo{margin-top:16px}.display{background:#080e1b;border:1px solid #34405b;border-radius:10px;padding:12px;font-size:27px;text-align:right;overflow-wrap:anywhere}.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:8px}.keys button,.demo button{border:1px solid #354763;border-radius:8px;background:#1a2941;color:#eef2ff;padding:9px}.demo input{background:#090f1e;border:1px solid #384760;border-radius:8px;padding:10px;color:white;min-width:0;flex:1}.formrow{display:flex;gap:8px;margin:10px 0}.item{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #2b354a}.item span{flex:1;overflow-wrap:anywhere}.item input{flex:initial}.done{text-decoration:line-through;color:#8290ab}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat{background:#1a2540;border-radius:10px;padding:12px}.stat strong{display:block;font-size:25px;color:#90ddff}.contact{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}#cv{display:none}@media(max-width:680px){.wrap{padding:0 19px}.links{gap:10px;font-size:12px}.hero-grid,.split,.cards{grid-template-columns:1fr}.hero-grid{gap:24px;padding-top:32px}.portrait{max-width:190px;grid-row:1}.monogram{font-size:75px}nav{height:62px}.links a:last-child{display:none}section{padding:38px 0}}@media print{body *{visibility:hidden}#cv,#cv *{visibility:visible}#cv{display:block;position:absolute;inset:0;color:#111;background:white;padding:20px}header,footer,dialog{display:none}}
+</style>
+<style>
+.portrait{aspect-ratio:4/5;max-width:310px;border-radius:22px;background:#18243a;border-color:#40506a}
+.portrait img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;object-position:50% 40%}
+.portrait:before{display:none}
+.portrait small{background:#101728df;padding:5px 12px;border-radius:20px;color:#e9edff}
+.contact-link{display:flex;align-items:center;gap:9px;overflow-wrap:anywhere}
+.contact-link svg{width:20px;height:20px;flex-shrink:0;fill:currentColor}
+.contact #contactLinks{margin-top:0}
+footer.contact-footer{padding:40px 0;border-top:1px solid #203245;background:#0e1a29;color:#edf5ff;font-size:16px;scroll-margin-top:110px}
+body{background:#0b1421;color:#edf5ff}
+header{background:#0d1826f5;border-color:#203344}
+nav{height:auto;min-height:92px;flex-direction:column;justify-content:center;gap:7px;padding-top:10px;padding-bottom:10px}
+.brand{font-size:22px;color:#39d9f5;display:flex;align-items:center;gap:10px}
+.brand img{width:40px;height:40px;object-fit:cover;object-position:50% 28%;border:2px solid #35d9ee;border-radius:50%}
+.brand b{display:grid;place-items:center;border:2px solid #35d9ee;border-radius:50%;width:38px;height:38px;font-size:15px;color:#53e2f4}
+.links{gap:22px;font-weight:650;flex-wrap:wrap;justify-content:center}
+.hero{background:radial-gradient(ellipse at 12% 65%,#123544,transparent 48%),radial-gradient(ellipse at 85% 45%,#1a2643,transparent 55%),#101d2b}
+.hero-grid{display:flex;flex-direction:column-reverse;justify-content:center;text-align:center;gap:24px;min-height:0;padding-top:45px;padding-bottom:52px}
+.hero-grid>div:first-child{max-width:720px}
+.hero-grid .actions{justify-content:center}
+.home.hero{padding:0}
+.home .landing-page{max-width:720px}
+.home .landing-page h2{font-size:clamp(20px,3vw,29px);color:#63ddef;letter-spacing:-.02em;margin:8px 0 16px}
+.typing-cursor{display:inline-block;color:#63ddef;animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+.typing-text{display:inline-block;white-space:nowrap;vertical-align:bottom}
+@media(prefers-reduced-motion:reduce){.typing-text{animation:none;max-width:none}.typing-cursor{animation:none}}
+.portrait{width:210px;height:210px;max-width:none;aspect-ratio:1;border-radius:50%;border:3px solid #36d9f2;box-shadow:0 0 0 10px #35d9ee12,0 0 35px #35d9ee30}
+.portrait img{object-position:50% 28%;transform:scale(1.05)}
+.portrait small{display:none}
+h1{font-size:clamp(38px,6.5vw,66px);letter-spacing:-.045em;margin:13px 0}
+h1 br{display:none}h1 span{color:#57dff4;background:none}
+.lead,.eyebrow,.gradient{color:#63ddef}
+.btn{border-color:#287b92;background:#142738;color:#8beaff}
+.primary{background:linear-gradient(110deg,#24cfe5,#55aef5);color:#071926}
+.card{background:#142235;border-color:#27394c}
+.art{height:145px;background:linear-gradient(135deg,#123445,#192a42);padding:18px}
+.mini{width:78%;height:100%;background:#101d2d;border:1px solid #34536a;border-radius:9px;box-shadow:0 8px 18px #040b1666;overflow:hidden;position:relative}
+.mini-bar{height:18px;background:#1e3043;display:flex;align-items:center;gap:4px;padding:0 8px}
+.mini-bar i{width:5px;height:5px;background:#56d5e9;border-radius:50%}
+.mini-content{padding:9px;display:flex;gap:7px;flex-direction:column}
+.mini-line{height:5px;border-radius:4px;background:#38526c}
+.mini-row{display:flex;gap:6px}
+.mini-cell{flex:1;background:#203c52;border:1px solid #30536c;border-radius:4px;height:22px}
+.mini-cell.accent{background:#1f6878}
+.mini-calc{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+.mini-calc i{height:9px;border-radius:3px;background:#29455d}
+.mini-calc i:nth-child(4n){background:#24788b}
+.card,.btn,.portrait{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-3px);border-color:#36758b;box-shadow:0 10px 24px #030b1640}
+.btn:hover{border-color:#63ddef;transform:translateY(-2px)}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.hero-grid>div{animation:appear .65s ease both}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.alt{background:#0e1a29;border-color:#203245}
+.education-title{font-size:clamp(32px,5vw,48px);margin:5px 0 22px}
+.edu-description{padding:25px;border:1px solid #27394c;border-radius:17px;background:#142235}
+.edu-icon{font-size:28px;margin-bottom:10px}
+.edu-description h4{color:#63ddef;font-size:13px;margin:16px 0 3px;text-transform:uppercase;letter-spacing:1px}
+.edu-details{color:#a5b0cb;margin:17px 0 0}
+.about-me{max-width:850px;margin:auto}
+.about-me>p{font-size:clamp(16px,2vw,18px);line-height:1.75}
+.about .about-me{max-width:none;background:linear-gradient(120deg,#19263a,#142135);border:1px solid #304055;border-left:5px solid #25d5ed;border-radius:22px;padding:clamp(22px,5vw,65px);transition:box-shadow .25s ease,border-color .25s ease,transform .25s ease}
+.about .about-me h1{text-align:center;font-size:clamp(32px,5vw,55px);margin:0 0 clamp(20px,4vw,40px)}
+.about .about-me h1::after{content:"";display:block;width:65px;height:5px;border-radius:8px;background:linear-gradient(90deg,#25d5ed,#438aff);margin:16px auto 0}
+.about .about-me>p{font-size:clamp(16px,2.1vw,23px);line-height:1.9;margin:0;color:#c0cee0}
+.about .about-me:hover,.about .about-me:focus,.about .about-me:active{border-color:#37879b;border-left-color:#25d5ed;box-shadow:0 8px 30px #1acbe51c;transform:translateY(-2px)}
+.community-card{background:linear-gradient(120deg,#19263a,#142135);border:1px solid #304055;border-left:5px solid #25d5ed;border-radius:22px;padding:clamp(22px,4vw,42px);margin-top:18px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.community-card:hover,.community-card:focus,.community-card:active{transform:translateY(-3px);border-color:#37879b;border-left-color:#25d5ed;box-shadow:0 8px 30px #1acbe51c}
+.community-heading{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.community-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#153a49;color:#63ddef;flex-shrink:0}
+.community-icon svg{width:25px;height:25px;fill:currentColor}
+.community-heading h3{margin:0;color:#edf5ff}
+.community-role{color:#63ddef;font-size:14px;margin:2px 0 0}
+.community-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.community-highlight{padding:14px 16px;border:1px solid #304760;border-radius:11px;background:#182b3e;color:#c0cee0;transition:background .2s,border-color .2s}
+.community-highlight:hover,.community-highlight:focus{background:#1a3847;border-color:#48d7ec}
+@media(max-width:540px){.community-highlights{grid-template-columns:1fr}.community-heading{gap:12px}}
+@media(prefers-reduced-motion:reduce){.community-card,.community-highlight{transition:none;transform:none!important}}
+@media(prefers-reduced-motion:reduce){.about .about-me{transition:none;transform:none!important}}
+.skill-card{padding:22px;border:1px solid #27394c;border-radius:16px;background:#142235}
+.skill-card h3{color:#63ddef;margin-bottom:14px}
+.skill-card .tags{margin:0}
+.skill-card .tag{font-size:14px;padding:5px 11px}
+.skills-section .cards{margin-top:20px}
+#skills.skills{display:block;margin:0}
+#skills .cards{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:22px}
+#skills .skill-card{cursor:pointer;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+#skills .skill-card:hover,#skills .skill-card:focus-visible,#skills .skill-card.active{transform:translateY(-5px);border-color:#48d7ec;box-shadow:0 8px 25px #24cfe52b}
+#skills .skill-card h2{font-size:21px;color:#63ddef;margin:0 0 13px}
+#skills .skill-card p{display:inline-block;margin:3px 5px 3px 0;padding:5px 10px;background:#203248;border:1px solid #304760;border-radius:7px;font-size:14px}
+#skills .skills-title{font-size:clamp(30px,4vw,42px);margin:0}
+@media(max-width:800px){#skills .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#skills .cards{grid-template-columns:1fr}}
+section{scroll-margin-top:115px}
+@media(max-width:680px){.portrait{width:175px;height:175px;max-width:none}.links{gap:12px}.links a:last-child{display:inline}.hero-grid{padding-top:36px}}
+@media(max-width:680px){.portrait{max-width:180px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home"><img src="metasebiya-profile.jpg" alt="Metasebiya Dagnew"> Metasebiya</a><div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact Me</a></div></nav></header>
+<main>
+<section class="home hero" id="home"><div class="wrap hero-grid"><div class="landing-page"><h1>Hi, I’m Metasebiya <span>Dagnew</span></h1><h2 aria-label="Information Systems Student, Frontend Developer, MERN Stack Developer"><span class="typing-text" aria-hidden="true">Information Systems Student</span><span class="typing-cursor" aria-hidden="true">|</span></h2><p class="muted" id="home-text">I’m a third-year Information Systems student at Wollo University, Kombolcha Institute of Technology. I build responsive websites with HTML, CSS, JavaScript and React while developing my web skills.</p><div class="actions home-buttons"><a class="btn primary" href="#projects">View Projects</a><a class="btn" href="metasebiya-resume.pdf" download>Download CV</a><a class="btn" href="#contact">Contact Me</a></div></div><div class="portrait img" id="portrait"><img src="metasebiya-profile.jpg" alt="Portrait of Metasebiya Dagnew"></div></div></section>
+<section id="about" class="about"><div class="wrap"><div class="about-me" tabindex="0"><h1>About Me</h1><p id="about-text">I am a 3rd Year Information System student at Wollo University. I enjoy building responsive web applications and solving programming problems. My goal is to become a Full Stack Software Engineer while continuing to grow my skills in web development and software engineering. Currently focusing on frontend development with React and building full-stack applications.</p></div></div></section>
+<section id="projects" class="alt"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Interactive work</div><h2>Project demos</h2></div></div><p class="muted">Working portfolio prototypes for review and further development.</p><div class="cards" id="cards"></div></div></section>
+<section id="skills" class="skills"><div class="wrap">
+<h1 class="skills-title">My Skills</h1>
+<div class="cards">
+<div class="skill-card frontend"><h2>Frontend</h2><p>HTML</p><p>CSS</p><p>JavaScript</p><p>React</p></div>
+<div class="skill-card backend"><h2>Backend</h2><p>Node.js</p><p>Express.js</p></div>
+<div class="skill-card database"><h2>Databases</h2><p>SQL Server</p><p>MongoDB</p></div>
+<div class="skill-card programming"><h2>Programming</h2><p>Java</p><p>C++</p></div>
+<div class="skill-card tools"><h2>Tools</h2><p>Git</p><p>GitHub</p><p>Bootstrap</p><p>Linux</p></div>
+</div></div></section>
+<section class="alt" id="volunteer"><div class="wrap"><div class="eyebrow">Community</div><h2>Volunteer Experience</h2>
+<div class="community-card" tabindex="0">
+<div class="community-heading"><div class="community-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8.5-5.4-10-11a5.5 5.5 0 0 1 10-4 5.5 5.5 0 0 1 10 4c-1.5 5.6-10 11-10 11z"/></svg></div><div><h3>KIOT Charity Club</h3><p class="community-role">Volunteer</p></div></div>
+<p class="muted">Supported people in need and helped organize charity events through the university club.</p>
+<div class="community-highlights"><div class="community-highlight" tabindex="0">Community support</div><div class="community-highlight" tabindex="0">Event organization</div></div>
+</div></div></section>
+<section id="education" class="education"><div class="wrap"><div class="eyebrow">Academic background</div><h2 class="education-title">My Education</h2><div class="edu-description"><div class="edu-icon" aria-hidden="true">🎓</div><h3>Bachelor of Science in Information System</h3><h4>University</h4><p>Wollo University</p><h4>Duration</h4><p>2024 – Present</p><p class="edu-details">Currently studying Information System, web development, data structures, algorithms, databases, networking and operating systems.</p></div></div></section>
+</main>
+<footer class="contact-footer" id="contact"><div class="wrap contact"><div><div class="eyebrow">Contact</div><h2>Contact Me</h2><p class="muted">For internships, projects and opportunities.</p></div><div class="actions" id="contactLinks"></div></div></footer>
+<dialog id="modal"><div class="dialog-head"><h3 id="demoTitle"></h3><button class="btn" onclick="modal.close()">Close ×</button></div><p class="note" id="demoDesc"></p><div class="demo" id="demo"></div></dialog>
+<article id="cv"><h1>Metasebiya Dagnew</h1><p>Information Systems Student | Web Developer</p><p>Addis Ababa, Ethiopia</p><h2>Profile</h2><p>Third-year Information Systems student interested in web development and practical digital tools.</p><h2>Education</h2><p>Wollo University, Kombolcha Institute of Technology (KIOT)<br>Information Systems, third year<br>2024–2028</p><h2>Skills</h2><p>HTML, CSS, JavaScript, React, Node.js</p><h2>Volunteer experience</h2><p>KIOT Charity Club — Supported people in need and helped organize charity events.</p><h2>Portfolio prototypes</h2><p>Student Dashboard, Smart Calculator, Study Planner, Charity Events. Prototypes prepared for review and further development.</p><h2>Languages</h2><p>Amharic, English</p></article>
+<script>
+const projects=[
+{name:'Student Dashboard',desc:'A compact overview of courses, progress and upcoming study tasks.',icon:'dashboard'},
+{name:'Smart Calculator',desc:'An interactive calculator for basic arithmetic with clear and delete controls.',icon:'calc'},
+{name:'Study Planner',desc:'A personal task list with completion tracking and local saving.',icon:'list'},
+{name:'Charity Events',desc:'A simple event register for planning community activities.',icon:'heart'}];
+const shapes={
+dashboard:'<rect x="12" y="10" width="116" height="70" rx="7"/><path d="M12 27h116M42 27v53M52 39h29v13H52zM90 39h25v13H90zM53 67l15-8 13 4 15-9 19 4"/>',
+calc:'<rect x="43" y="5" width="54" height="78" rx="8"/><rect x="51" y="13" width="38" height="16" rx="3"/><path d="M52 42h8m10 0h8m9 0h4M52 53h8m10 0h8m9 0h4M52 65h8m10 0h8m9 0h4"/>',
+list:'<rect x="25" y="8" width="90" height="73" rx="8"/><path d="m34 27 5 5 8-10m7 6h48M34 45l5 5 8-10m7 6h48M35 62h10m9 0h48"/>',
+heart:'<path d="M70 75 33 40C9 14 47 0 70 25 93 0 131 14 107 40Z"/><path d="M25 42h25l8-14 13 29 10-17h34"/>'};
+document.getElementById('cards').innerHTML=projects.map((p,i)=>'<article class="card"><div class="art"><svg viewBox="0 0 140 90" fill="none" stroke="#96d9ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">'+shapes[p.icon]+'</svg></div><div class="card-body"><div class="eyebrow">Demo 0'+(i+1)+'</div><h3>'+p.name+'</h3><p class="muted">'+p.desc+'</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><button class="btn" onclick="openDemo('+i+')">Try demo ↗</button></div></article>').join('');
+const modal=document.getElementById('modal'),demo=document.getElementById('demo');
+document.querySelectorAll('#skills .skill-card').forEach(card=>{
+ card.tabIndex=0;
+ card.setAttribute('role','button');
+ card.setAttribute('aria-pressed','false');
+ function toggleCard(){
+  const wasActive=card.classList.contains('active');
+  document.querySelectorAll('#skills .skill-card').forEach(c=>{c.classList.remove('active');c.setAttribute('aria-pressed','false')});
+  if(!wasActive){card.classList.add('active');card.setAttribute('aria-pressed','true')}
+ }
+ card.addEventListener('click',toggleCard);
+ card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleCard()}});
+});
+const roleText=document.querySelector('.typing-text');
+const roles=['Information Systems Student','Frontend Developer','MERN Stack Developer'];
+const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
+let roleIndex=0,letter=roles[0].length,deleting=true,roleTimer;
+function cycleRole(){
+ if(motionPreference.matches)return;
+ const word=roles[roleIndex];
+ letter+=deleting?-1:1;
+ roleText.textContent=word.slice(0,letter);
+ let delay=deleting?45:75;
+ if(!deleting&&letter===word.length){deleting=true;delay=1800}
+ else if(deleting&&letter===0){deleting=false;roleIndex=(roleIndex+1)%roles.length;delay=250}
+ roleTimer=setTimeout(cycleRole,delay);
+}
+function startRoles(){
+ clearTimeout(roleTimer);
+ roleIndex=0;letter=roles[0].length;deleting=true;roleText.textContent=roles[0];
+ if(!motionPreference.matches)roleTimer=setTimeout(cycleRole,1800);
+}
+motionPreference.addEventListener('change',startRoles);
+startRoles();
+const miniBar='<div class="mini-bar"><i></i><i></i><i></i></div>';
+const line='<div class="mini-line"></div>';
+const miniBodies=[
+ '<div class="mini-row"><i class="mini-cell accent"></i><i class="mini-cell"></i><i class="mini-cell"></i></div>'+line+line,
+ '<div class="mini-line" style="height:9px"></div><div class="mini-calc">'+Array(12).fill('<i></i>').join('')+'</div>',
+ Array(3).fill('<div class="mini-row"><i class="mini-cell accent" style="flex:0 0 13px;height:12px"></i><div class="mini-line" style="flex:1;margin-top:4px"></div></div>').join(''),
+ '<div class="mini-row"><i class="mini-cell accent"></i><i class="mini-cell"></i></div>'+line+line
+];
+document.querySelectorAll('.art').forEach((art,i)=>{art.setAttribute('aria-hidden','true');art.innerHTML='<div class="mini">'+miniBar+'<div class="mini-content">'+miniBodies[i]+'</div></div>'});
+let expression='',tasks=read('study-tasks',[]),events=read('charity-events',[]);
+function read(k,f){try{return JSON.parse(localStorage.getItem(k))||f}catch{return f}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
+function openDemo(i){document.getElementById('demoTitle').textContent=projects[i].name;document.getElementById('demoDesc').textContent=projects[i].desc;demo.replaceChildren();if(i===0){demo.innerHTML='<div class="stats"><div class="stat"><strong>4</strong>Sample courses</div><div class="stat"><strong>72%</strong>Sample progress</div></div><h3 style="margin-top:16px">Sample courses</h3><p>Database Systems · Web Development<br>Systems Analysis · Project Management</p>'}if(i===1){expression='';drawCalc()}if(i===2)drawList(false);if(i===3)drawList(true);modal.showModal()}
+function drawCalc(){demo.innerHTML='<div class="display" id="display"></div><div class="keys"></div>';document.getElementById('display').textContent=expression||'0';const keys=demo.querySelector('.keys');['C','⌫','(',')','7','8','9','/','4','5','6','*','1','2','3','-','0','.','=','+'].forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>calc(k);keys.append(b)})}
+function calc(k){if(k==='C')expression='';else if(k==='⌫')expression=expression.slice(0,-1);else if(k==='='){try{if(!/^[0-9+*/(). -]+$/.test(expression)||/\*\*|\/\/|\/\*/.test(expression))throw Error();let n=Function('"use strict";return ('+expression+')')();if(!Number.isFinite(n))throw Error();expression=String(n)}catch{expression=''}}else if(expression.length<80)expression+=k;drawCalc()}
+function drawList(isEvent){const arr=isEvent?events:tasks;demo.innerHTML='<form class="formrow"><input required maxlength="100" aria-label="New entry" placeholder="'+(isEvent?'Event name':'New study task')+'"><button>Add</button></form><div class="items"></div>';const form=demo.querySelector('form'),list=demo.querySelector('.items');form.onsubmit=e=>{e.preventDefault();let s=form.querySelector('input').value.trim();if(!s)return;arr.push({name:s,done:false});persist(isEvent);drawList(isEvent)};if(!arr.length)list.textContent='No entries yet. Add one above.';arr.forEach((v,i)=>{const row=document.createElement('div');row.className='item';const check=document.createElement('input');check.type='checkbox';check.checked=v.done;check.setAttribute('aria-label','Mark complete');check.onchange=()=>{v.done=check.checked;persist(isEvent);drawList(isEvent)};const name=document.createElement('span');name.textContent=v.name;if(v.done)name.className='done';const del=document.createElement('button');del.textContent='Remove';del.onclick=()=>{arr.splice(i,1);persist(isEvent);drawList(isEvent)};row.append(check,name,del);list.append(row)})}
+function persist(e){save(e?'charity-events':'study-tasks',e?events:tasks)}
+// Add approved public contact details here when available.
+const contact = {phone:'+251951454563', telegram:'@pomii66', instagram:'@pomi_dag', email:'mmeti7967@gmail.com', linkedin:'https://www.linkedin.com/in/metasebiya-dagnew-998609416'};
+const channels = [
+ ['Phone',contact.phone, v=>'tel:'+v.replace(/[^+\d]/g,'')],
+ ['Telegram',contact.telegram, v=>'https://t.me/'+encodeURIComponent(v.replace(/^@/,''))],
+ ['Instagram',contact.instagram, v=>'https://www.instagram.com/'+encodeURIComponent(v.replace(/^@/,''))+'/'],
+ ['Email',contact.email, v=>'mailto:'+encodeURIComponent(v)],
+ ['LinkedIn',contact.linkedin, v=>v]
+];
+const icons = {
+ Phone:'<path d="M6.6 2.5 3.5 4.1c-1.1.6-.9 3.5.9 7.1 2.1 4.2 5.7 7.8 9.9 9.6 3.4 1.5 5.8 1.3 6.4.2l1.4-3.2-5.1-2.5-1.8 2.2c-3.5-1.6-5.9-4-7.4-7.3l2.1-1.9z"/>',
+ Telegram:'<path d="M21.7 3.1 2.8 10.4c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.9 5.8c.2.7.1 1 .9 1 .6 0 .9-.3 1.2-.6l2.3-2.3 4.8 3.5c.9.5 1.5.3 1.7-.8L23.4 4c.3-1.3-.5-1.8-1.7-.9ZM8.2 13.1l11.9-7.5c.6-.4 1.1-.2.6.2l-9.8 8.9-.4 4.1z"/>',
+ Instagram:'<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"/>',
+ Email:'<path d="M2 5h20v14H2zm2 2v1l8 5 8-5V7l-8 5z"/>',
+ LinkedIn:'<path d="M3 3h18v18H3zm3 7v8h3v-8zm1.5-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM11 10v8h3v-4c0-2 3-2 3 0v4h3v-5c0-4-4-4-6-2v-1z"/>'
+};
+channels.forEach(([label,value,url])=>{if(!value.trim())return;const a=document.createElement('a');a.className='btn contact-link';a.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+icons[label]+'</svg>';const t=document.createElement('span');t.textContent=label==='Phone'||label==='Email'?value:label;a.append(t);a.href=url(value.trim());a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',label+': '+value);document.getElementById('contactLinks').append(a)});
+function printCV(){window.print()}
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+</script>
+</body></html>
+
+
+
+
+
+
+
+
+
